@@ -1,0 +1,269 @@
+/* CSS for Heading */
+.heading {
+  display: flex;
+  justify-content: space-between;
+}
+* {
+  margin: 0%;
+}
+.head {
+  display: flex;
+}
+.logo img {
+  width: 70px;
+  margin-top: 5px;
+}
+.header a {
+  text-decoration: none;
+  color: black;
+  display: flex;
+  font-size: 30px;
+  padding-top: 15px;
+  margin-left: 10px;
+}
+.header p{
+    margin-left: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 17px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* CSS for from Starts from here  */
+.signinmain{
+    display: flex;
+}
+body{
+    background-image: url(Signinpage.jpg);
+    background-repeat: no-repeat;
+    background-position: 800px;
+    background-size: 550px;
+}
+.formsignin form{
+    margin-left: 70px;
+    margin-top: 100px;
+}
+
+.formsignin form h3{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+form #DOB{
+    padding-right: 250px;
+}
+
+form select{
+     padding-top: 10px;
+    background: fixed rgb(246, 246, 250);
+    border: none;
+    border-radius: 5px;
+    padding-right: 243px;
+    padding-bottom: 10px;
+}
+
+.formsignin form label{
+    margin-right: 70px;
+}
+
+.formsignin form input{
+    padding-top: 10px;
+    background: fixed rgb(246, 246, 250);
+    border: none;
+    border-radius: 5px;
+    padding-right: 200px;
+    padding-bottom: 10px;
+    font-size: 15px;
+}
+
+.formsignin form input::placeholder{
+    border: none;
+}
+
+.formsignin form button{
+    background: fixed rgb(108, 108, 255);
+    border: none;
+    margin-top: 30px;
+    padding-right: 285px;
+    padding-left: 285px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#label1{
+    margin-right: 138px;
+}
+#label3{
+    margin-right: 128px;
+}
+#label4{
+    margin-right: 163px;
+}
+#label5{
+    margin-right: 142px;
+}
+#label6{
+    margin-right: 119px;
+}
+#label7{
+    margin-right: 108px;
+}
+#label8{
+    margin-right: 114px;
+}
+#label9{
+    margin-right: 152px;
+}
+#label10{
+    margin-right: 80px;
+}
+#label11{
+    margin-left: 430px;
+}
+#label11 a{
+    text-decoration: none;
+    color: black;
+    margin-top: 20px;
+}
+/* Section-6 starts from here. */
+.section-6{
+  margin-bottom: 15px;
+}
+.copyright p{
+  font-size: 15px;
+  color: rgb(82, 80, 80);
+  margin-left: 125px;
+}
+
+
+
+
+/* Media Query for mobile  */
+
+@media (max-width: 600px) {
+  body {
+    background-size: 100% 100%; 
+    background-position: 200px 0px;
+  }
+  .heading {
+    display: grid;
+  }
+  .logo img {
+    width: 80px;
+  }
+  .header a {
+    font-size: 15px;
+    line-height: 1.2;
+    margin-top: 15px;
+  }
+  .header p {
+    font-size: 10px;
+  }
+
+  .formsignin form {
+    margin-left: 20px;
+    margin-top: 80px;
+    font-size: 15px;
+  }
+
+  .formsignin form h3 {
+    margin-bottom: 30px;
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .formsignin form input {
+    padding-top: 10px;
+    background: fixed rgb(246, 246, 250);
+    border: none;
+    border-radius: 5px;
+    padding-right: 70px;
+    padding-bottom: 10px;
+    font-size: 15px;
+  }
+  .formsignin form select{
+    padding-top: 10px;
+    background: fixed rgb(246, 246, 250);
+    border: none;
+    border-radius: 5px;
+    padding-right: 120px;
+    padding-bottom: 10px;
+    font-size: 15px;
+  }
+
+  form #DOB{
+     padding-top: 10px;
+    background: fixed rgb(246, 246, 250);
+    border: none;
+    border-radius: 5px;
+    padding-right: 130px;
+    padding-bottom: 10px;
+    font-size: 15px;
+  }
+
+  .formsignin form input::placeholder {
+    border: none;
+  }
+
+  .formsignin form button {
+    background: fixed rgb(108, 108, 255);
+    border: none;
+    margin-top: 20px;
+    padding-right: 105px;
+    padding-left: 105px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+  }
+
+  #label1 {
+    margin-right: 30px;
+    margin-bottom: 0%;
+  }
+  #label2 {
+    margin-right: 30px;
+  }
+  #label11 {
+    margin-left: 100px;
+    font-size: 13px;
+  }
+
+  /* Section-6 starts from here. */
+  .section-6 {
+    margin-bottom: 15px;
+  }
+  .copyright p {
+    font-size: 15px;
+    color: rgb(82, 80, 80);
+    margin-left: 125px;
+  }
+  #label12 a {
+    text-decoration: none;
+  }
+   .copyright p {
+      font-size: 13px;
+      color: rgb(82, 80, 80);
+      margin-left: 10px;
+      margin-right: 90px;
+      text-align: center;
+    }
+}
+
+
+/* For Tablet  */
+@media (min-width:601px) and (max-width:1024px) {
+  body {
+    background-size: 100%;
+    background-position: 400px 0px;
+  }
+}
